@@ -1,0 +1,21 @@
+**Log on to codeastro.com for more projects!***
+
+**Database Name: bikershubdb**
+
+**Developed by bikershub**
+
+**Recommended PHP Version 5.6, 7.4**
+
+
+
+**Customer Verification should be done by accessing the database and changing its active status**
+
+**Admin Login Details**
+
+Email   : admin@mail.com
+Password: Password@123
+
+** if you want to mail functionality then do some configurations in xampp files
+** php.ini
+** sendmail
+** enabled two factor authentication and generate temporary password
